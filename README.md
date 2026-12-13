@@ -9,7 +9,6 @@
 
 ### 🔧 What I'm working on
 - Building a strong RTL Design & Verification portfolio, one project at a time
-- Designing a **4-bit RISC Processor** in Verilog
 - Deepening my SystemVerilog & UVM skills for verification roles
 
 ### 💻 Featured Projects
