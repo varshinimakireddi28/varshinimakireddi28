@@ -1,6 +1,6 @@
 # Hi there, I'm Varshini Makireddi 👋
 
-🎓 ECE Undergraduate (5th Semester) @ MVGR College of Engineering  
+🎓 ECE Undergraduate (6th Semester) @ MVGR College of Engineering  
 📍 Vishakhapatnam, India  
 🎯 Aspiring VLSI Engineer — targeting **Design Verification** role  
 📘 Preparing for **GATE 2028** (IIT/NIT M.Tech + PSU pathway)
